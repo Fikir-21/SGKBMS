@@ -1,0 +1,13 @@
+# Local application data (may contain personal information)
+budget.txt
+monthly_budget.txt
+quiz_scores.txt
+
+# Compiled programs
+*.exe
+*.out
+*.o
+
+# IDE / editor files
+.vscode/
+.idea/
